@@ -4,7 +4,7 @@ app=Flask(__name__)
 
 @app.route("/")
 def home():
-    return "<p>Hello World!</p>"
+    return "<p>Flask huiswerk hoofdstuk 11</p>"
 
 
 
